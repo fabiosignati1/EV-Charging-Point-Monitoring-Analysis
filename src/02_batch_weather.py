@@ -14,7 +14,7 @@ def pipeline_meteo_completa():
     # ==========================================
     # SETUP PERCORSI (Cartella 'data')
     # ==========================================
-    BASE_DIR = Path(__file__).parent
+    BASE_DIR = Path(__file__).resolve().parent.parent  # radice del progetto (gli script sono in src/)
     DATA_DIR = BASE_DIR / "data"
     
     # Assicuriamoci che la cartella 'data' esista, altrimenti la creiamo

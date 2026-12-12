@@ -11,7 +11,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(message)s')
 def esegui_data_enrichment():
     logging.info("🧠 Avvio Data Enrichment: Fusione Popolazione + Densità...")
     
-    BASE_DIR = Path(__file__).parent
+    BASE_DIR = Path(__file__).resolve().parent.parent  # radice del progetto (gli script sono in src/)
     DATA_DIR = BASE_DIR / "data"
     
     # 1. Puntiamo DIRETTAMENTE al file Excel originale

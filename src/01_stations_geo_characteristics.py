@@ -13,7 +13,7 @@ def load_infrastructure_geodata():
     logging.info("🌍 Avvio caricamento Master Data Colonnine (GeoJSON -> MongoDB)...")
     
     # 1. Definizione Percorsi
-    BASE_DIR = Path(__file__).parent
+    BASE_DIR = Path(__file__).resolve().parent.parent  # radice del progetto (gli script sono in src/)
     DATA_DIR = BASE_DIR / "data"
     file_colonnine = DATA_DIR / "ricarica_colonnine.geojson"
     
